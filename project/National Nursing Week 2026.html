@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>National Nursing Week 2026 – Atlantic Canada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal: #0E8181;
+    --teal-dark: #0a6464;
+    --teal-light: #e8f5f5;
+    --teal-mid: #c8e8e8;
+    --red: #a63a31;
+    --red-hover: #8c2e26;
+    --white: #ffffff;
+    --off-white: #f4faf9;
+    --text: #1a2422;
+    --text-light: #4a5e5b;
+    --label: #0E8181;
+    --border: #d0e8e4;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: #fff;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ─── UTILITIES ──────────────────────────────── */
+  .label {
+    display: block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+  .label-white { color: rgba(255,255,255,0.7); }
+  .label-teal { color: var(--teal); }
+
+  h1, h2, h3 { font-family: 'Lora', Georgia, serif; }
+
+  .btn {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 4px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .btn-red {
+    background: var(--red);
+    color: #fff;
+    border: 2px solid var(--red);
+  }
+  .btn-red:hover { background: var(--red-hover); border-color: var(--red-hover); }
+  .btn-outline-white {
+    background: transparent;
+    color: #fff;
+    border: 2px solid rgba(255,255,255,0.6);
+  }
+  .btn-outline-white:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+  .btn-outline-teal {
+    background: transparent;
+    color: var(--teal);
+    border: 2px solid var(--teal);
+  }
+  .btn-outline-teal:hover { background: var(--teal); color: #fff; }
+
+  .section { padding: 72px 0; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  .container-wide { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* ─── HERO ───────────────────────────────────── */
+  .hero {
+    background: var(--teal);
+    text-align: center;
+    padding: 80px 32px 90px;
+    color: #fff;
+  }
+  .hero-badge {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.45);
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    padding: 4px 14px;
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.12;
+    color: #fff;
+    max-width: 620px;
+    margin: 0 auto 18px;
+  }
+  .hero-quote {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 18px;
+  }
+  .hero p {
+    font-size: 14.5px;
+    color: rgba(255,255,255,0.8);
+    max-width: 480px;
+    margin: 0 auto 36px;
+    line-height: 1.65;
+  }
+  .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  /* ─── THEME SECTION ─────────────────────────── */
+  .theme-section {
+    background: #fff;
+    padding: 72px 0;
+  }
+  .theme-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+  .theme-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    line-height: 1.25;
+    margin-bottom: 20px;
+  }
+  .theme-blockquote {
+    background: var(--teal-light);
+    border-left: 4px solid var(--teal);
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    border-radius: 0 4px 4px 0;
+  }
+  .theme-blockquote p {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--teal-dark);
+    margin-bottom: 6px;
+  }
+  .theme-blockquote span {
+    font-size: 11px;
+    color: var(--teal);
+    font-weight: 500;
+  }
+  .theme-text p { font-size: 14px; color: var(--text-light); line-height: 1.7; margin-bottom: 14px; }
+  .theme-image-wrap {
+    position: relative;
+  }
+  .theme-image-wrap .img-placeholder {
+    width: 100%;
+    aspect-ratio: 3/2.8;
+    background: linear-gradient(135deg, #4a9e8e 0%, #2a7a6e 50%, #1a5a52 100%);
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .theme-image-wrap .img-placeholder::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ccircle cx='30' cy='20' r='14' fill='rgba(255,255,255,0.07)'/%3E%3Cellipse cx='30' cy='50' rx='22' ry='16' fill='rgba(255,255,255,0.05)'/%3E%3C/svg%3E") center/cover;
+  }
+  .nnw-badge {
+    position: relative;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(2px);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 4px;
+    text-align: left;
+  }
+  .nnw-badge .nnw-title {
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  .nnw-badge .nnw-sub {
+    font-size: 9px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.75);
+    margin-top: 4px;
+  }
+  .cna-logo {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: rgba(255,255,255,0.92);
+    border-radius: 3px;
+    padding: 6px 10px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--teal);
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .nurses-img-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255,255,255,0.25);
+    font-size: 11px;
+    font-family: monospace;
+    letter-spacing: 0.05em;
+    text-align: center;
+    pointer-events: none;
+  }
+
+  /* ─── FIRST NATIONS HEALTH ──────────────────── */
+  .fnh-section {
+    background: var(--off-white);
+    padding: 72px 0;
+  }
+  .fnh-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    margin-bottom: 12px;
+  }
+  .fnh-section > .container > p {
+    color: var(--text-light);
+    font-size: 14px;
+    max-width: 520px;
+    margin-bottom: 40px;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .stat-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 24px 20px;
+  }
+  .stat-num {
+    font-size: 26px;
+    font-weight: 700;
+    font-family: 'Lora', serif;
+    color: var(--teal);
+    margin-bottom: 8px;
+    line-height: 1;
+  }
+  .stat-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--teal);
+    margin-bottom: 6px;
+  }
+  .stat-body { font-size: 12.5px; color: var(--text-light); line-height: 1.55; }
+
+  /* ─── INDIGENOUS LEADERSHIP ─────────────────── */
+  .indigenous-section {
+    background: var(--teal-light);
+    padding: 72px 0;
+  }
+  .indigenous-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 52px;
+    align-items: start;
+  }
+  .indigenous-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    line-height: 1.2;
+    margin-bottom: 20px;
+  }
+  .indigenous-left p {
+    font-size: 13.5px;
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+  .info-card {
+    background: var(--teal);
+    border-radius: 6px;
+    padding: 20px 22px;
+    margin-bottom: 14px;
+  }
+  .info-card h4 {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .info-card .card-label {
+    font-size: 9.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 10px;
+    display: block;
+  }
+  .info-card p {
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.82);
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+
+  /* ─── EVENTS ─────────────────────────────────── */
+  .events-section {
+    background: #fff;
+    padding: 72px 0;
+  }
+  .events-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+  .events-section > .container > p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 36px;
+    max-width: 560px;
+  }
+  .events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .event-card {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    font-size: 12.5px;
+  }
+  .event-head {
+    background: var(--teal);
+    color: #fff;
+    padding: 14px;
+    min-height: 150px;
+    display: flex;
+    gap: 0;
+    align-items: stretch;
+  }
+  .event-date-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    text-align: center;
+    padding-right: 12px;
+  }
+  .event-day {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    display: block;
+  }
+  .event-num {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+    color: #fff;
+    display: block;
+    margin: 2px 0;
+  }
+  .event-month {
+    font-size: 9px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    display: block;
+  }
+  .event-divider {
+    width: 1px;
+    background: rgba(255,255,255,0.25);
+    margin-right: 12px;
+    flex-shrink: 0;
+  }
+  .event-title-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex: 1;
+  }
+  .event-time-head {
+    font-size: 10px;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .event-location-head {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-bottom: 6px;
+  }
+  .event-head h4 {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.35;
+    margin: 0;
+  }
+  .event-body {
+    background: #fff;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .event-body p { color: var(--text-light); line-height: 1.55; font-size: 12px; margin-bottom: 10px; }
+  .event-speaker {
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--text);
+    margin-bottom: 10px;
+    line-height: 1.4;
+  }
+  .event-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; }
+  .tag {
+    display: inline-block;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 4px 9px;
+    border-radius: 3px;
+  }
+  .tag-webinar { background: var(--red); color: #fff; }
+  .tag-inperson { background: var(--red); color: #fff; }
+  .tag-ceremony { background: var(--red); color: #fff; }
+  .tag-register { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); cursor: pointer; }
+  .tag-agenda { background: transparent; color: var(--teal); border: 1.5px solid var(--teal); cursor: pointer; }
+
+  /* ─── SHARE YOUR THANKS ─────────────────────── */
+  .thanks-section {
+    background: var(--teal);
+    padding: 72px 32px;
+    text-align: center;
+    color: #fff;
+  }
+  .thanks-section h2 {
+    font-size: 38px;
+    color: #fff;
+    margin-bottom: 14px;
+  }
+  .thanks-section > p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.82);
+    max-width: 480px;
+    margin: 0 auto 28px;
+    line-height: 1.65;
+  }
+  .thanks-pills {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+  }
+  .thanks-pill {
+    border: 1px solid rgba(255,255,255,0.4);
+    border-radius: 20px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255,255,255,0.85);
+    font-family: 'Lora', serif;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .thanks-pill::before {
+    content: '♥';
+    color: var(--red);
+    font-style: normal;
+    font-size: 11px;
+  }
+
+  /* ─── PLANNING / TOOLKIT ────────────────────── */
+  .toolkit-section {
+    background: #fff;
+    padding: 72px 0;
+  }
+  .toolkit-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .toolkit-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .toolkit-left p {
+    font-size: 13.5px;
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 24px;
+  }
+  .hashtags { font-size: 13px; margin-top: 14px; }
+  .hashtags a {
+    color: var(--teal);
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 8px;
+  }
+  .checklist { list-style: none; padding: 0; }
+  .checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 13.5px;
+    color: var(--text-light);
+    margin-bottom: 14px;
+    line-height: 1.5;
+  }
+  .checklist li::before {
+    content: '✓';
+    color: var(--teal);
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ─── OTHER LEARNING ────────────────────────── */
+  .learning-section {
+    background: var(--off-white);
+    padding: 72px 0;
+  }
+  .learning-section h2 {
+    font-size: 30px;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+  .learning-section > .container > p {
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 36px;
+    max-width: 520px;
+  }
+  .learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .learning-card {
+    background: #fff;
+    border: 1px solid var(--red);
+    border-radius: 6px;
+    padding: 22px 20px;
+  }
+  .learning-card .tag-small {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--teal);
+    border: 1px solid var(--teal-mid);
+    border-radius: 3px;
+    padding: 2px 7px;
+    margin-bottom: 12px;
+  }
+  .learning-card h4 {
+    font-family: 'Lora', serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .learning-card p { font-size: 12.5px; color: var(--text-light); line-height: 1.6; }
+
+  /* ─── CNA FOOTER ─────────────────────────────── */
+  .cna-footer {
+    padding: 40px 32px;
+    background: var(--off-white);
+  }
+  .cna-footer-card {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: var(--teal);
+    border-radius: 8px;
+    padding: 36px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    color: #fff;
+  }
+  .cna-footer-card h3 {
+    font-size: 22px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .cna-footer-card > div > p {
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.82);
+    max-width: 400px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .cna-detail {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 5px;
+  }
+  .cna-detail::before {
+    content: '●';
+    color: var(--red);
+    font-size: 8px;
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══════════════════════════════════════════════════ -->
+<section class="hero">
+  <span class="hero-badge">May 11–17, 2026</span>
+  <h1>Honouring Nurses<br>Across Atlantic Canada</h1>
+  <p class="hero-quote">"The Power of Nurses to Transform Health"</p>
+  <p>National Nursing Week 2026 is an opportunity to recognise the vital role nurses play in improving health, advancing wellness, and strengthening communities. In First Nations communities, nurses are the heart of care.</p>
+  <div class="hero-btns">
+    <a href="#events" class="btn btn-red">View Events</a>
+    <a href="#toolkit" class="btn btn-red">Download Resources</a>
+  </div>
+</section>
+
+<!-- ═══ THEME SECTION ══════════════════════════════════════════ -->
+<section class="theme-section">
+  <div class="theme-inner">
+    <div class="theme-text">
+      <span class="label" style="color: rgb(166, 58, 49); font-size: 12px">This Year's Theme</span>
+      <h2>The Power of Nurses to Transform Health</h2>
+      <div class="theme-blockquote" style="background-color: rgb(203, 232, 219)">
+        <p style="color: rgb(46, 68, 68); font-size: 17px">"Nurses are the heart of care, walking alongside individuals, families, and communities."</p>
+        <span style="color: rgb(90, 112, 112); font-size: 13px">National Nursing Week 2026</span>
+      </div>
+      <p style="font-size: 15px">This year's theme celebrates nurses as leaders, knowledge keepers, advocates, and partners in care. In First Nations communities, nurses walk alongside individuals, families, and communities, supporting holistic models of health grounded in culture, connection, and self-determination.</p>
+      <p style="font-size: 15px">National Nursing Week 2026 takes place from Monday, May 11, to Sunday, May 17, and is an occasion to reflect on the extraordinary impact nurses have across communities and lives.</p>
+    </div>
+    <div class="theme-image-wrap">
+      <div style="width:100%;aspect-ratio:3/2.8;background:#c8dede;border-radius:4px;display:flex;align-items:center;justify-content:center;">
+        <span style="color:#7aadad;font-size:13px;font-family:'DM Sans',sans-serif;letter-spacing:0.05em;">[ Image placeholder ]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FIRST NATIONS HEALTH ═══════════════════════════════════ -->
+<section class="fnh-section">
+  <div class="container">
+    <span class="label" style="color: rgb(166, 58, 49); font-size: 12px">Why This Week Matters</span>
+    <h2>Nurses in First Nations Health</h2>
+    <p style="font-size: 15px">Nurses working in First Nations communities build relationships, advocate for equity, and support wellness in ways that honour Indigenous values and ways of knowing.</p>
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-num">01</div>
+        <div class="stat-title" style="font-size: 15px">Trust-Based Relationships</div>
+        <p class="stat-body" style="font-size: 13px">Building long-term relationships that support continuity of care across generations and families.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">02</div>
+        <div class="stat-title" style="font-size: 14px">Culturally Safe Care</div>
+        <p class="stat-body" style="font-size: 13px">Delivering culturally safe, trauma-informed, and community-centred services grounded in dignity.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">03</div>
+        <div class="stat-title" style="font-size: 14px">Equity and Advocacy</div>
+        <p class="stat-body" style="font-size: 13px">Advocating for equity, access, and system change in response to the ongoing impacts of colonisation.</p>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">04</div>
+        <div class="stat-title" style="font-size: 14px">Lifelong Wellness</div>
+        <p class="stat-body" style="font-size: 13px">Supporting wellness across the lifespan, from prenatal care to Elders' care, with compassion at the centre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INDIGENOUS LEADERSHIP ══════════════════════════════════ -->
+<section class="indigenous-section" style="color: rgb(26, 36, 34); background-color: rgb(14, 129, 129)">
+  <div class="indigenous-inner">
+    <div class="indigenous-left">
+      <span class="label label-teal" style="color: rgb(255, 255, 255); font-size: 12px">Indigenous Nurses Day</span>
+      <h2 style="color: rgb(255, 255, 255)">Honouring Indigenous Nursing Leadership</h2>
+      <p style="color: rgb(255, 255, 255); font-size: 1px">Indigenous Nurses Day (April 10) is a nationally recognised day to honour and celebrate the extraordinary contributions of First Nations, Inuit, and Metis nurses across Canada.</p>
+      <p style="color: rgb(255, 255, 255); font-size: 15px">Indigenous nurses strengthen First Nations health by integrating cultural knowledge into practice, advancing strength-based and community-centred approaches to care, and fostering culturally safer health-care environments grounded in dignity, respect, and relationship.</p>
+      <p style="color: rgb(255, 255, 255); font-size: 15px">This day also serves as a reminder of the shared responsibility of nurses and health systems to address the ongoing impacts of colonialism, and to advance Truth and Reconciliation in everyday practice.</p>
+    </div>
+    <div class="indigenous-right">
+      <div class="info-card" style="background-color: rgb(41, 145, 145); border-color: rgb(255, 255, 255); border-width: 0.5px; border-style: solid">
+        <h4 style="font-size: 16px">Charlotte Edith Anderson Monture</h4>
+        <span class="card-label" style="font-size: 11px; font-weight: 900; letter-spacing: 1.1px">Kanien'kehá:ka · First Indigenous Registered Nurse in Canada</span>
+        <p style="font-size: 15px">Indigenous Nurses Day honours the legacy of Charlotte Edith Anderson Monture, a Kanien'kehá:ka woman and the first Indigenous registered nurse in Canada, whose leadership and courage continue to inspire the nursing profession today.</p>
+      </div>
+      <div class="info-card" style="background-color: rgb(41, 145, 145); border-width: 0.5px 0.5px 0.5px 0px; border-style: solid; border-color: rgb(255, 255, 255)">
+        <h4 style="font-size: 1px">The Path: Your Journey Through Indigenous Canada</h4>
+        <p style="font-size: 15px">The Canadian Nurses Association partners with NVision Insight Group to offer this cultural awareness course, supporting nurses in building understanding, accountability, and meaningful change in practice.</p>
+        <a href="#" class="btn btn-red" style="font-size:13px; padding:8px 18px;">Access the Course</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ EVENTS ═════════════════════════════════════════════════ -->
+<section class="events-section" id="events">
+  <div class="container">
+    <span class="label" style="font-size: 12px; color: rgb(166, 58, 49)">Schedule</span>
+    <h2>National Nursing Week Events</h2>
+    <p style="font-size: 15px">Nine events across five days of presentations, workshops, and conversations. All webinars are virtual and free to attend.</p>
+    <div class="events-grid">
+
+      <!-- Event 1 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day" style="font-size: 9.6px">Mon</span><span class="event-num" style="font-size: 24px">11</span><span class="event-month" style="font-size: 9.6px">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head" style="font-size: 10.4px">1:00 PM ET</span><h4 style="font-size: 13.12px">The Leadership of Indigenous Nurses: Uplifting the Next 7 Generations</h4></div>
+        </div>
+        <div class="event-body">
+          <p>Presentation and facilitated discussion on intergenerational mentorship and supporting Indigenous nurses in educational institutions.</p>
+          <p class="event-speaker"><strong>Dr. Erica (Samma) Hurley, RN, PhD</strong> — Asst. Professor, Memorial University</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 2 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Tue</span><span class="event-num">12–14</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-location-head" style="background-color: rgb(14, 129, 129); font-weight: 400">In-Person · Dartmouth, NS</span><h4>Atlantic First Nations Community Health Nursing Workshop</h4></div>
+        </div>
+        <div class="event-body">
+          <p>Health professionals across Atlantic First Nations communities gather for professional development, connection, and knowledge-sharing.</p>
+          <div class="event-tags">
+            <span class="tag tag-inperson">In-Person</span>
+            <span class="tag tag-agenda">View Agenda</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 3 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Tue</span><span class="event-num">12</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">12:00 PM ET</span><h4>The Power of Nursing Leadership in Politics</h4></div>
+        </div>
+        <div class="event-body">
+          <p>CNA leadership in conversation with Ministers of Health on how nursing experience shapes public policy.</p>
+          <p class="event-speaker"><strong>Hon. Michelle Thompson, MLA, RN</strong> — NS Minister of Health<br><strong>Hon. Lesa Semmler, MLA, RN</strong> — NWT Minister of Health</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 4 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Tue</span><span class="event-num">12</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">12:00 PM – 2:00 PM ET</span><h4>2026 ISC Annual Award of Excellence in Nursing Ceremony</h4></div>
+        </div>
+        <div class="event-body">
+          <p>Save the Date! The event program, poster and registration link will be shared shortly. Stay tuned for details on this special celebration.</p>
+          <div class="event-tags">
+            <span class="tag tag-ceremony">Ceremony</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 5 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Wed</span><span class="event-num">13</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">10:00 – 11:30 AM ET</span><h4>Let's Talk</h4></div>
+        </div>
+        <div class="event-body">
+          <p>A facilitated conversation on timely topics in nursing practice. Full details and speakers to be announced.</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 6 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Wed</span><span class="event-num">13</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">1:00 PM ET</span><h4>Students and Early Career Nurses: National &amp; Global Leadership</h4></div>
+        </div>
+        <div class="event-body">
+          <p>Celebrating Canada's impact on the global stage with the SECN Alliance and the Canadian Nursing Students' Association.</p>
+          <p class="event-speaker"><strong>Scarlett Montserrat Sanabria-Ramos</strong> — President, CNSA</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 7 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Thu</span><span class="event-num">14</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">1:00 PM ET</span><h4>The Power and Impact of Nurses Specialised in Wound, Ostomy and Continence Care</h4></div>
+        </div>
+        <div class="event-body">
+          <p>How specialised nursing empowers patients, mentors health-care teams, and drives evidence-informed practice.</p>
+          <p class="event-speaker"><strong>Dr. Kimberly LeBlanc, PhD, RN, NSWOC, FAAN</strong> — President, CNA Board</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 8 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Fri</span><span class="event-num">15</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">1:00 PM ET</span><h4>The Knowledge Process Model</h4></div>
+        </div>
+        <div class="event-body">
+          <p>A knowledge-based staffing framework to bridge the gap between practical and registered nurses, built around patient needs.</p>
+          <p class="event-speaker"><strong>Dianne Martin, RPN, RN, MA, FCAN</strong> — CEO, WoRPN</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event 9 -->
+      <div class="event-card">
+        <div class="event-head">
+          <div class="event-date-col"><span class="event-day">Tue</span><span class="event-num">12</span><span class="event-month">May</span></div>
+          <div class="event-divider"></div>
+          <div class="event-title-col"><span class="event-time-head">12:00 PM ET</span><h4>Free CASN Webinar – Advancing Equity Through Decentralized Nursing Education</h4></div>
+        </div>
+        <div class="event-body">
+          <p>A free webinar from the Canadian Association of Schools of Nursing exploring decentralized models of nursing education and their role in advancing health equity across Canada.</p>
+          <p class="event-speaker"><strong>Dr. Leigh Chapman</strong> — Canada's Chief Nursing Officer</p>
+          <div class="event-tags">
+            <span class="tag tag-webinar">Webinar</span>
+            <span class="tag tag-register">Register</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SHARE YOUR THANKS ═══════════════════════════════════════ -->
+<section class="thanks-section">
+  <span class="label label-white" style="font-size: 1px">Flood the Board with Gratitude</span>
+  <h2>Share Your Thanks</h2>
+  <p style="font-size: 15px">Nurses give so much of themselves, every single day. Take a moment to share a memory, a thank you, or a simple message of appreciation. Let's flood this board with kindness.</p>
+  <div class="thanks-pills">
+    <div class="thanks-pill">"Thank you for always showing up"</div>
+    <div class="thanks-pill">"You made such a difference"</div>
+    <div class="thanks-pill">"We see you, we appreciate you"</div>
+  </div>
+  <a href="#" class="btn btn-red">Post to the Gratitude Board</a>
+</section>
+
+<!-- ═══ TOOLKIT ════════════════════════════════════════════════ -->
+<section class="toolkit-section" id="toolkit" style="background-color: rgb(244, 250, 247)">
+  <div class="toolkit-inner">
+    <div class="toolkit-left">
+      <span class="label" style="font-size: 12px; color: rgb(140, 46, 38)">Downloadable Resources</span>
+      <h2>Planning activities for National Nursing Week 2026?</h2>
+      <p style="color: rgb(46, 68, 68); font-size: 15px">Download the official CNA toolkit to help you celebrate and recognise the impact of nurses at your workplace, clinic, or in your community. Everything you need to show your appreciation and spread the word.</p>
+      <a href="#" class="btn btn-red">Download the Toolkit</a>
+      <div class="hashtags">
+        Share with <a href="#">#CNA2026</a> <a href="#">#NursingWeek2026</a> <a href="#">#ThePowerofNurses</a>
+      </div>
+    </div>
+    <div class="toolkit-right">
+      <ul class="checklist">
+        <li style="color: rgb(46, 68, 68); font-size: 15px">Social media graphics for Instagram, Facebook, X, and LinkedIn</li>
+        <li style="color: rgb(46, 68, 68); font-size: 15px">Printable posters for your workplace or community space</li>
+        <li style="color: rgb(46, 68, 68); font-size: 15px">Shareable digital resources for your team or clinic</li>
+        <li style="color: rgb(46, 68, 68); font-size: 15px">Campaign assets aligned with the national theme</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ OTHER LEARNING ══════════════════════════════════════════ -->
+<section class="learning-section" style="background-color: rgb(255, 255, 255)">
+  <div class="container">
+    <span class="label" style="color: rgb(140, 46, 38); font-size: 12px">Professional Development</span>
+    <h2>Other Learning Opportunities</h2>
+    <p style="font-size: 15px">Beyond National Nursing Week, these resources support ongoing learning, wellness, and professional growth for nurses across Canada.</p>
+    <div class="learning-grid">
+      <div class="learning-card">
+        <span class="tag-small">Webinar Series</span>
+        <h4 style="color: rgb(26, 42, 42)">Supporting and Sustaining the Mental Health and Wellness of Our Nursing Workforce</h4>
+        <p style="color: rgb(90, 112, 112); font-size: 13px">A three-part series by the Canadian Nurses Association, Canadian Federation of Mental Health Nurses and Canadian Federation of Nurses Unions.</p>
+      </div>
+      <div class="learning-card">
+        <span class="tag-small">Cultural Awareness</span>
+        <h4 style="color: rgb(26, 42, 42)">The Path: Your Journey Through Indigenous Canada</h4>
+        <p style="color: rgb(90, 112, 112); font-size: 1px">A cultural awareness course through a CNA and NVision Insight Group partnership, supporting nurses in building understanding, accountability, and meaningful change.</p>
+      </div>
+      <div class="learning-card">
+        <span class="tag-small" style="border-color: rgb(203, 232, 219)">Past Webinars</span>
+        <h4 style="color: rgb(26, 42, 42)">2025 Nursing Week Webinar Recordings</h4>
+        <p style="color: rgb(90, 112, 112); font-size: 1px">Sessions include "The Power of Nurses to Transform Care with AI," "Transforming Health, Our Future and Our Planet," and "Nurses Transforming Health Through Patient Safety Leadership."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CNA CONFERENCE FOOTER ══════════════════════════════════ -->
+<div class="cna-footer" style="background-color: rgb(244, 250, 247)">
+  <div class="cna-footer-card">
+    <div>
+      <span class="label" style="margin-bottom:6px;color:rgba(255,255,255,0.7);">Mark Your Calendar</span>
+      <h3>CNA Conference 2026</h3>
+      <p style="font-size: 1px">The first national nursing conference organised by CNA in eight years is coming to Winnipeg. Join nurses from across Canada for three days of connection, learning, and leadership.</p>
+      <div class="cna-detail" style="font-size: 1px">September 21–23, 2026</div>
+      <div class="cna-detail" style="font-size: 15px">Winnipeg, MB</div>
+    </div>
+    <div style="flex-shrink:0;">
+      <a href="#" class="btn btn-outline-teal" style="white-space:nowrap;background:#fff;color:var(--teal);border-color:#fff;">Register Now</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  function equalizeEventHeads() {
+    const grid = document.querySelector('.events-grid');
+    if (!grid) return;
+    const heads = Array.from(grid.querySelectorAll('.event-head'));
+    heads.forEach(h => h.style.height = '');
+    const cols = 3;
+    for (let i = 0; i < heads.length; i += cols) {
+      const row = heads.slice(i, i + cols);
+      const maxH = Math.max(...row.map(h => h.offsetHeight));
+      row.forEach(h => h.style.height = maxH + 'px');
+    }
+  }
+  document.addEventListener('DOMContentLoaded', equalizeEventHeads);
+  window.addEventListener('resize', equalizeEventHeads);
+</script>
+</body>
+</html>
