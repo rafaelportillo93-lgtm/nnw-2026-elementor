@@ -1,0 +1,689 @@
+/* ==================================================================
+   NATIONAL NURSING WEEK 2026 — COMPANION STYLES
+   ==================================================================
+   Add this CSS in Elementor → Site Settings → Custom CSS
+   (or Appearance → Customize → Additional CSS in WordPress).
+   All selectors are scoped to NNW classes, so nothing here affects
+   other pages or your theme's header/footer.
+   ================================================================== */
+
+/* Brand variables — change these to retheme the whole page */
+:root {
+  --nnw-teal:       #0E8181;
+  --nnw-teal-2:     #299191;     /* slightly lighter teal for cards */
+  --nnw-teal-mint:  #cbe8db;     /* mint blockquote bg */
+  --nnw-teal-soft:  #c8dede;     /* placeholder bg */
+  --nnw-red:        #a63a31;
+  --nnw-red-hover:  #8c2e26;
+  --nnw-off-white:  #f4faf9;
+  --nnw-text:       #1a2422;
+  --nnw-text-soft:  #4a5e5b;
+  --nnw-border:     #d0e8e4;
+}
+
+/* ---------- Page-wide typography baseline ------------------------ */
+.elementor-section[class*="nnw-"] {
+  font-family: 'DM Sans', sans-serif;
+}
+.elementor-section[class*="nnw-"] .elementor-heading-title {
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Section-level container width (full-bleed bg, content capped) */
+.nnw-hero > .elementor-container,
+.nnw-theme > .elementor-container,
+.nnw-fnh > .elementor-container,
+.nnw-indigenous > .elementor-container,
+.nnw-events > .elementor-container,
+.nnw-thanks > .elementor-container,
+.nnw-toolkit > .elementor-container,
+.nnw-learning > .elementor-container,
+.nnw-cna-footer > .elementor-container {
+  max-width: 1100px;
+}
+
+/* ---------- Shared label / heading helpers ----------------------- */
+.nnw-label .elementor-heading-title {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.nnw-label-red .elementor-heading-title  { color: var(--nnw-red); }
+.nnw-label-white .elementor-heading-title { color: rgba(255,255,255,0.75); }
+
+.nnw-h2 .elementor-heading-title {
+  font-size: 30px;
+  color: var(--nnw-teal);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.nnw-h2-white .elementor-heading-title {
+  font-size: 30px;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.nnw-section-intro .elementor-text-editor p {
+  color: var(--nnw-text-soft);
+  font-size: 15px;
+  line-height: 1.65;
+  max-width: 560px;
+  margin-bottom: 36px;
+}
+
+/* ---------- Buttons --------------------------------------------- */
+.nnw-btn-red .elementor-button {
+  background: var(--nnw-red);
+  color: #fff;
+  border: 2px solid var(--nnw-red);
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: background 0.2s, border-color 0.2s;
+}
+.nnw-btn-red .elementor-button:hover,
+.nnw-btn-red .elementor-button:focus {
+  background: var(--nnw-red-hover);
+  border-color: var(--nnw-red-hover);
+  color: #fff;
+}
+.nnw-btn-small .elementor-button {
+  font-size: 13px;
+  padding: 8px 18px;
+}
+.nnw-btn-cna-white .elementor-button {
+  background: #fff;
+  color: var(--nnw-teal);
+  border: 2px solid #fff;
+  border-radius: 4px;
+  padding: 10px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.nnw-btn-cna-white .elementor-button:hover {
+  background: rgba(255,255,255,0.9);
+  color: var(--nnw-teal);
+}
+
+/* ==================================================================
+   1. HERO
+   ================================================================== */
+.nnw-hero {
+  background: var(--nnw-teal) !important;
+  padding: 80px 32px 90px;
+  text-align: center;
+  color: #fff;
+}
+.nnw-hero-badge .elementor-heading-title {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif !important;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  padding: 4px 14px;
+  margin-bottom: 24px;
+}
+.nnw-hero-h1 .elementor-heading-title {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.12;
+  color: #fff;
+  max-width: 620px;
+  margin: 0 auto 18px;
+}
+.nnw-hero-quote .elementor-heading-title {
+  font-family: 'Lora', serif !important;
+  font-style: italic;
+  font-size: 17px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.85);
+  margin-bottom: 18px;
+}
+.nnw-hero-body .elementor-text-editor p {
+  font-size: 14.5px;
+  color: rgba(255,255,255,0.8);
+  max-width: 480px;
+  margin: 0 auto 36px;
+  line-height: 1.65;
+}
+
+/* Hero buttons row — flex side-by-side */
+.nnw-hero-btns,
+.nnw-hero-btns > .elementor-container,
+.nnw-hero-btns-col {
+  text-align: center;
+}
+.nnw-hero-btns-col > .elementor-widget-wrap,
+.nnw-hero-btns-col > .elementor-element-populated {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+}
+.nnw-hero-btns-col .elementor-widget-button {
+  width: auto !important;
+  flex: 0 0 auto;
+}
+
+/* ==================================================================
+   2. THIS YEAR'S THEME
+   ================================================================== */
+.nnw-theme {
+  background: #fff !important;
+  padding: 72px 0;
+}
+.nnw-theme > .elementor-container {
+  align-items: flex-start;
+  gap: 56px;
+}
+.nnw-blockquote {
+  background: var(--nnw-teal-mint);
+  border-left: 4px solid var(--nnw-teal);
+  padding: 16px 20px;
+  margin: 0 0 20px;
+  border-radius: 0 4px 4px 0;
+}
+.nnw-blockquote p {
+  font-family: 'Lora', serif;
+  font-style: italic;
+  font-size: 17px;
+  color: #2e4444;
+  margin: 0 0 6px;
+}
+.nnw-blockquote cite {
+  font-style: normal;
+  font-size: 13px;
+  color: #5a7070;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+}
+.nnw-theme-text .elementor-text-editor p {
+  font-size: 15px;
+  color: var(--nnw-text-soft);
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+.nnw-theme-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+}
+
+/* ==================================================================
+   3. FIRST NATIONS HEALTH
+   ================================================================== */
+.nnw-fnh {
+  background: var(--nnw-off-white) !important;
+  padding: 72px 0;
+}
+.nnw-stats-grid > .elementor-container {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.nnw-stat-card > .elementor-element-populated {
+  background: #fff;
+  border: 1px solid var(--nnw-border);
+  border-radius: 6px;
+  padding: 24px 20px !important;
+  height: 100%;
+}
+.nnw-stat-num .elementor-heading-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--nnw-teal);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.nnw-stat-title .elementor-heading-title {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--nnw-teal);
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+.nnw-stat-body .elementor-text-editor p {
+  font-size: 13px;
+  color: var(--nnw-text-soft);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==================================================================
+   4. INDIGENOUS LEADERSHIP
+   ================================================================== */
+.nnw-indigenous {
+  background: var(--nnw-teal) !important;
+  padding: 72px 0;
+}
+.nnw-indigenous > .elementor-container {
+  align-items: flex-start;
+  gap: 52px;
+}
+.nnw-indigenous-text .elementor-text-editor p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.9);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+.nnw-info-card {
+  background: var(--nnw-teal-2);
+  border: 0.5px solid rgba(255,255,255,0.5);
+  border-radius: 6px;
+  margin-bottom: 14px !important;
+  padding: 0;
+}
+.nnw-info-card > .elementor-container > .elementor-column > .elementor-element-populated {
+  padding: 20px 22px !important;
+}
+.nnw-info-card-title .elementor-heading-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+.nnw-info-card-subtitle .elementor-heading-title {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 10px;
+}
+.nnw-info-card-body .elementor-text-editor p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+/* ==================================================================
+   5. EVENTS — 3 × 3 GRID
+   ================================================================== */
+.nnw-events {
+  background: #fff !important;
+  padding: 72px 0;
+}
+.nnw-events-row {
+  margin-bottom: 14px !important;
+}
+.nnw-events-row > .elementor-container {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.nnw-event-widget {
+  padding: 0 !important;
+}
+.nnw-event-card {
+  border: 1px solid var(--nnw-border);
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+}
+.nnw-event-head {
+  background: var(--nnw-teal);
+  color: #fff;
+  padding: 14px;
+  display: flex;
+  align-items: stretch;
+}
+.nnw-event-date-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  text-align: center;
+  padding-right: 12px;
+}
+.nnw-event-day,
+.nnw-event-month {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.7);
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+}
+.nnw-event-num {
+  font-family: 'Lora', serif;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  display: block;
+  margin: 2px 0;
+}
+.nnw-event-divider {
+  width: 1px;
+  background: rgba(255,255,255,0.25);
+  margin-right: 12px;
+  flex-shrink: 0;
+  align-self: stretch;
+}
+.nnw-event-title-col {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.nnw-event-time {
+  font-size: 10px;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 6px;
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+}
+.nnw-event-location {
+  display: inline-block;
+  width: max-content;
+  font-size: 9px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  padding: 2px 7px;
+  border-radius: 3px;
+  margin-bottom: 6px;
+  font-family: 'DM Sans', sans-serif;
+}
+.nnw-event-head h4 {
+  font-family: 'Lora', serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.35;
+  margin: 0;
+}
+.nnw-event-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.nnw-event-body p {
+  color: var(--nnw-text-soft);
+  line-height: 1.55;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.nnw-event-speaker {
+  font-size: 11.5px !important;
+  font-weight: 500;
+  color: var(--nnw-text) !important;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+.nnw-event-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 4px;
+}
+.nnw-tag {
+  display: inline-block;
+  font-size: 9.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 3px;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.3;
+}
+.nnw-tag-red  { background: var(--nnw-red); color: #fff; }
+.nnw-tag-teal { background: transparent; color: var(--nnw-teal);
+                border: 1.5px solid var(--nnw-teal); }
+
+/* ==================================================================
+   6. SHARE YOUR THANKS
+   ================================================================== */
+.nnw-thanks {
+  background: var(--nnw-teal) !important;
+  padding: 72px 32px;
+  text-align: center;
+}
+.nnw-thanks-h2 .elementor-heading-title {
+  font-size: 38px;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.nnw-thanks-body .elementor-text-editor p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.82);
+  max-width: 480px;
+  margin: 0 auto 28px;
+  line-height: 1.65;
+}
+.nnw-thanks-pills {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+.nnw-thanks-pill {
+  border: 1px solid rgba(255,255,255,0.4);
+  border-radius: 20px;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-style: italic;
+  color: rgba(255,255,255,0.85);
+  font-family: 'Lora', serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nnw-thanks-pill::before {
+  content: '\2665';
+  color: var(--nnw-red);
+  font-style: normal;
+  font-size: 11px;
+}
+
+/* ==================================================================
+   7. PLANNING / TOOLKIT
+   ================================================================== */
+.nnw-toolkit {
+  background: #f4faf7 !important;
+  padding: 72px 0;
+}
+.nnw-toolkit > .elementor-container {
+  align-items: flex-start;
+  gap: 64px;
+}
+.nnw-toolkit-text .elementor-text-editor p {
+  font-size: 15px;
+  color: #2e4444;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+.nnw-hashtags {
+  font-size: 13px;
+  margin-top: 14px;
+  color: var(--nnw-text-soft);
+}
+.nnw-hashtags a {
+  color: var(--nnw-teal);
+  text-decoration: none;
+  font-weight: 500;
+  margin-right: 8px;
+}
+.nnw-hashtags a:hover { text-decoration: underline; }
+
+/* Icon-list checklist */
+.nnw-checklist .elementor-icon-list-item {
+  font-size: 15px;
+  color: #2e4444;
+  line-height: 1.5;
+  font-family: 'DM Sans', sans-serif;
+}
+.nnw-checklist .elementor-icon-list-icon {
+  color: var(--nnw-teal);
+}
+.nnw-checklist .elementor-icon-list-icon i { font-size: 14px; }
+
+/* ==================================================================
+   8. OTHER LEARNING OPPORTUNITIES
+   ================================================================== */
+.nnw-learning {
+  background: #fff !important;
+  padding: 72px 0;
+}
+.nnw-learning-grid > .elementor-container {
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+.nnw-learning-card > .elementor-element-populated {
+  background: #fff;
+  border: 1px solid var(--nnw-red);
+  border-radius: 6px;
+  padding: 22px 20px !important;
+  height: 100%;
+}
+.nnw-tag-small .elementor-heading-title {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--nnw-teal);
+  border: 1px solid #c8e8e8;
+  border-radius: 3px;
+  padding: 2px 7px;
+  margin-bottom: 12px;
+}
+.nnw-learning-card-title .elementor-heading-title {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #1a2a2a;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+.nnw-learning-card-body .elementor-text-editor p {
+  font-size: 13px;
+  color: #5a7070;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ==================================================================
+   9. CNA CONFERENCE 2026
+   ================================================================== */
+.nnw-cna-footer {
+  background: var(--nnw-off-white) !important;
+  padding: 40px 32px;
+}
+.nnw-cna-card {
+  background: var(--nnw-teal);
+  border-radius: 8px;
+  margin: 0 !important;
+  padding: 0;
+  overflow: hidden;
+}
+.nnw-cna-card > .elementor-container {
+  align-items: center;
+  padding: 36px 40px;
+  gap: 32px;
+}
+.nnw-cna-card .nnw-cna-card-h3 .elementor-heading-title {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.nnw-cna-desc .elementor-text-editor p {
+  font-size: 13.5px;
+  color: rgba(255,255,255,0.82);
+  max-width: 400px;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+.nnw-cna-detail .elementor-heading-title {
+  font-family: 'DM Sans', sans-serif !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 5px;
+}
+.nnw-cna-detail .elementor-heading-title::before {
+  content: '\25CF';
+  color: var(--nnw-red);
+  font-size: 8px;
+}
+.nnw-cna-btn-col > .elementor-element-populated {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+/* ==================================================================
+   RESPONSIVE
+   ================================================================== */
+@media (max-width: 960px) {
+  .nnw-hero-h1 .elementor-heading-title { font-size: 38px; }
+
+  /* 4-up stats → 2-up */
+  .nnw-stats-grid > .elementor-container > .elementor-column.nnw-stat-card {
+    width: calc(50% - 8px) !important;
+  }
+  /* Events 3-up → 2-up */
+  .nnw-events-row > .elementor-container > .elementor-column {
+    width: calc(50% - 7px) !important;
+  }
+  /* Learning 3-up → 2-up */
+  .nnw-learning-grid > .elementor-container > .elementor-column.nnw-learning-card {
+    width: calc(50% - 8px) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .nnw-hero { padding: 60px 24px 70px; }
+  .nnw-hero-h1 .elementor-heading-title { font-size: 28px; }
+  .nnw-hero-quote .elementor-heading-title { font-size: 15px; }
+  .nnw-thanks-h2 .elementor-heading-title { font-size: 28px; }
+
+  /* Stack everything to 1 column on phone */
+  .nnw-stats-grid > .elementor-container > .elementor-column.nnw-stat-card,
+  .nnw-events-row > .elementor-container > .elementor-column,
+  .nnw-learning-grid > .elementor-container > .elementor-column.nnw-learning-card {
+    width: 100% !important;
+  }
+
+  .nnw-cna-card > .elementor-container {
+    padding: 28px 24px;
+    gap: 16px;
+  }
+  .nnw-cna-btn-col > .elementor-element-populated {
+    justify-content: flex-start;
+  }
+  .nnw-thanks-pills { flex-direction: column; align-items: center; }
+}

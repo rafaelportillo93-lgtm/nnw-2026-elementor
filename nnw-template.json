@@ -1,0 +1,1474 @@
+{
+  "version": "0.4",
+  "title": "National Nursing Week 2026",
+  "type": "page",
+  "content": [
+    {
+      "id": "7ae8678",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-hero"
+      },
+      "elements": [
+        {
+          "id": "71616f2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "ef2487c",
+              "elType": "widget",
+              "settings": {
+                "title": "May 11–17, 2026",
+                "header_size": "div",
+                "align": "center",
+                "_css_classes": "nnw-hero-badge"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "d9155de",
+              "elType": "widget",
+              "settings": {
+                "title": "Honouring Nurses<br>Across Atlantic Canada",
+                "header_size": "h1",
+                "align": "center",
+                "_css_classes": "nnw-hero-h1"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "9854d53",
+              "elType": "widget",
+              "settings": {
+                "title": "\"The Power of Nurses to Transform Health\"",
+                "header_size": "div",
+                "align": "center",
+                "_css_classes": "nnw-hero-quote"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "42dbce3",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>National Nursing Week 2026 is an opportunity to recognise the vital role nurses play in improving health, advancing wellness, and strengthening communities. In First Nations communities, nurses are the heart of care.</p>",
+                "_css_classes": "nnw-hero-body"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "b20303b",
+              "elType": "section",
+              "settings": {
+                "structure": "10",
+                "_css_classes": "nnw-hero-btns"
+              },
+              "elements": [
+                {
+                  "id": "6cc450b",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 100,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-hero-btns-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "8f6625a",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "View Events",
+                        "link": {
+                          "url": "#nnw-events",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "_css_classes": "nnw-btn-red"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    },
+                    {
+                      "id": "b9208da",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Download Resources",
+                        "link": {
+                          "url": "#nnw-toolkit",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "_css_classes": "nnw-btn-red"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "a9c55b9",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "_css_classes": "nnw-theme"
+      },
+      "elements": [
+        {
+          "id": "6f595f4",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "34c13c0",
+              "elType": "widget",
+              "settings": {
+                "title": "This Year's Theme",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-red"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "32dea62",
+              "elType": "widget",
+              "settings": {
+                "title": "The Power of Nurses to Transform Health",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "500295a",
+              "elType": "widget",
+              "settings": {
+                "html": "<blockquote class=\"nnw-blockquote\"><p>\"Nurses are the heart of care, walking alongside individuals, families, and communities.\"</p><cite>National Nursing Week 2026</cite></blockquote>",
+                "_css_classes": "nnw-blockquote-wrap"
+              },
+              "elements": [],
+              "widgetType": "html"
+            },
+            {
+              "id": "4eb8a8e",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>This year's theme celebrates nurses as leaders, knowledge keepers, advocates, and partners in care. In First Nations communities, nurses walk alongside individuals, families, and communities, supporting holistic models of health grounded in culture, connection, and self-determination.</p>",
+                "_css_classes": "nnw-theme-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "aa24245",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>National Nursing Week 2026 takes place from Monday, May 11, to Sunday, May 17, and is an occasion to reflect on the extraordinary impact nurses have across communities and lives.</p>",
+                "_css_classes": "nnw-theme-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "3054f0a",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "2ea7a99",
+              "elType": "widget",
+              "settings": {
+                "image": {
+                  "url": "https://placehold.co/600x560/c8dede/7aadad?text=Nurses+Photo",
+                  "id": ""
+                },
+                "image_size": "full",
+                "image_alt": "Nurses across Atlantic Canada",
+                "_css_classes": "nnw-theme-image"
+              },
+              "elements": [],
+              "widgetType": "image"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "ffa3031",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-fnh"
+      },
+      "elements": [
+        {
+          "id": "359a069",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "28b9154",
+              "elType": "widget",
+              "settings": {
+                "title": "Why This Week Matters",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-red"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "ae8a3e4",
+              "elType": "widget",
+              "settings": {
+                "title": "Nurses in First Nations Health",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "3619bde",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Nurses working in First Nations communities build relationships, advocate for equity, and support wellness in ways that honour Indigenous values and ways of knowing.</p>",
+                "_css_classes": "nnw-section-intro"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "1a250b3",
+              "elType": "section",
+              "settings": {
+                "structure": "40",
+                "_css_classes": "nnw-stats-grid"
+              },
+              "elements": [
+                {
+                  "id": "47314b8",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-stat-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "6e33a2f",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "01",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-num"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "9377b63",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Trust-Based Relationships",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "d5f9563",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Building long-term relationships that support continuity of care across generations and families.</p>",
+                        "_css_classes": "nnw-stat-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "704033e",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-stat-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "7a0876d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "02",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-num"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "82498d9",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Culturally Safe Care",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "1ede5a1",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Delivering culturally safe, trauma-informed, and community-centred services grounded in dignity.</p>",
+                        "_css_classes": "nnw-stat-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "ec81953",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-stat-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "f7dc508",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "03",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-num"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "c499e55",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Equity and Advocacy",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "0a58e44",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Advocating for equity, access, and system change in response to the ongoing impacts of colonisation.</p>",
+                        "_css_classes": "nnw-stat-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "04e5692",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 25,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-stat-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "e3446af",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "04",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-num"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "ecde610",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Lifelong Wellness",
+                        "header_size": "div",
+                        "_css_classes": "nnw-stat-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "5e5146d",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Supporting wellness across the lifespan, from prenatal care to Elders' care, with compassion at the centre.</p>",
+                        "_css_classes": "nnw-stat-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "5cdac68",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "_css_classes": "nnw-indigenous"
+      },
+      "elements": [
+        {
+          "id": "f975d69",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "03782a7",
+              "elType": "widget",
+              "settings": {
+                "title": "Indigenous Nurses Day",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-white"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "dded00e",
+              "elType": "widget",
+              "settings": {
+                "title": "Honouring Indigenous Nursing Leadership",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2-white"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "3c9d986",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Indigenous Nurses Day (April 10) is a nationally recognised day to honour and celebrate the extraordinary contributions of First Nations, Inuit, and Métis nurses across Canada.</p>",
+                "_css_classes": "nnw-indigenous-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "34689ec",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Indigenous nurses strengthen First Nations health by integrating cultural knowledge into practice, advancing strength-based and community-centred approaches to care, and fostering culturally safer health-care environments grounded in dignity, respect, and relationship.</p>",
+                "_css_classes": "nnw-indigenous-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "2cab466",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>This day also serves as a reminder of the shared responsibility of nurses and health systems to address the ongoing impacts of colonialism, and to advance Truth and Reconciliation in everyday practice.</p>",
+                "_css_classes": "nnw-indigenous-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "367b0d3",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "6135fa4",
+              "elType": "section",
+              "settings": {
+                "structure": "10",
+                "_css_classes": "nnw-info-card"
+              },
+              "elements": [
+                {
+                  "id": "d97c4e9",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 100,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "ec7b2a4",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Charlotte Edith Anderson Monture",
+                        "header_size": "h4",
+                        "_css_classes": "nnw-info-card-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "7736565",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Kanien'kehá:ka · First Indigenous Registered Nurse in Canada",
+                        "header_size": "div",
+                        "_css_classes": "nnw-info-card-subtitle"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "e4422c8",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Indigenous Nurses Day honours the legacy of Charlotte Edith Anderson Monture, a Kanien'kehá:ka woman and the first Indigenous registered nurse in Canada, whose leadership and courage continue to inspire the nursing profession today.</p>",
+                        "_css_classes": "nnw-info-card-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "fba4607",
+              "elType": "section",
+              "settings": {
+                "structure": "10",
+                "_css_classes": "nnw-info-card"
+              },
+              "elements": [
+                {
+                  "id": "99269f3",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 100,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "0aa20a2",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "The Path: Your Journey Through Indigenous Canada",
+                        "header_size": "h4",
+                        "_css_classes": "nnw-info-card-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "4503839",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>The Canadian Nurses Association partners with NVision Insight Group to offer this cultural awareness course, supporting nurses in building understanding, accountability, and meaningful change in practice.</p>",
+                        "_css_classes": "nnw-info-card-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "bdec215",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Access the Course",
+                        "link": {
+                          "url": "#",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "_css_classes": "nnw-btn-red nnw-btn-small"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "28a9d15",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-events"
+      },
+      "elements": [
+        {
+          "id": "314ad47",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "d0b4b49",
+              "elType": "widget",
+              "settings": {
+                "title": "Schedule",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-red"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "5864c1f",
+              "elType": "widget",
+              "settings": {
+                "title": "National Nursing Week Events",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "b27a325",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Nine events across five days of presentations, workshops, and conversations. All webinars are virtual and free to attend.</p>",
+                "_css_classes": "nnw-section-intro"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "dda2c2e",
+              "elType": "section",
+              "settings": {
+                "structure": "30",
+                "_css_classes": "nnw-events-row"
+              },
+              "elements": [
+                {
+                  "id": "d10c06a",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "5072274",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Mon</span><span class=\"nnw-event-num\">11</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">1:00 PM ET</span><h4>The Leadership of Indigenous Nurses: Uplifting the Next 7 Generations</h4></div></header><div class=\"nnw-event-body\"><p>Presentation and facilitated discussion on intergenerational mentorship and supporting Indigenous nurses in educational institutions.</p><p class=\"nnw-event-speaker\"><strong>Dr. Erica (Samma) Hurley, RN, PhD</strong> — Asst. Professor, Memorial University</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "9d55169",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "610b4df",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Tue</span><span class=\"nnw-event-num\">12–14</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-location\">In-Person · Dartmouth, NS</span><h4>Atlantic First Nations Community Health Nursing Workshop</h4></div></header><div class=\"nnw-event-body\"><p>Health professionals across Atlantic First Nations communities gather for professional development, connection, and knowledge-sharing.</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">In-Person</span><span class=\"nnw-tag nnw-tag-teal\">View Agenda</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "4bea095",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "9fada18",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Tue</span><span class=\"nnw-event-num\">12</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">12:00 PM ET</span><h4>The Power of Nursing Leadership in Politics</h4></div></header><div class=\"nnw-event-body\"><p>CNA leadership in conversation with Ministers of Health on how nursing experience shapes public policy.</p><p class=\"nnw-event-speaker\"><strong>Hon. Michelle Thompson, MLA, RN</strong> — NS Minister of Health<br><strong>Hon. Lesa Semmler, MLA, RN</strong> — NWT Minister of Health</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "5deadf2",
+              "elType": "section",
+              "settings": {
+                "structure": "30",
+                "_css_classes": "nnw-events-row"
+              },
+              "elements": [
+                {
+                  "id": "c4e1ed0",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "e7f91e9",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Tue</span><span class=\"nnw-event-num\">12</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">12:00 PM – 2:00 PM ET</span><h4>2026 ISC Annual Award of Excellence in Nursing Ceremony</h4></div></header><div class=\"nnw-event-body\"><p>Save the Date! The event program, poster and registration link will be shared shortly. Stay tuned for details on this special celebration.</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Ceremony</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "6db513f",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "9f4aadc",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Wed</span><span class=\"nnw-event-num\">13</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">10:00 – 11:30 AM ET</span><h4>Let's Talk</h4></div></header><div class=\"nnw-event-body\"><p>A facilitated conversation on timely topics in nursing practice. Full details and speakers to be announced.</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "08708e3",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "da455d1",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Wed</span><span class=\"nnw-event-num\">13</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">1:00 PM ET</span><h4>Students and Early Career Nurses: National &amp; Global Leadership</h4></div></header><div class=\"nnw-event-body\"><p>Celebrating Canada's impact on the global stage with the SECN Alliance and the Canadian Nursing Students' Association.</p><p class=\"nnw-event-speaker\"><strong>Scarlett Montserrat Sanabria-Ramos</strong> — President, CNSA</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            },
+            {
+              "id": "0339c87",
+              "elType": "section",
+              "settings": {
+                "structure": "30",
+                "_css_classes": "nnw-events-row"
+              },
+              "elements": [
+                {
+                  "id": "3b0b941",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "9446820",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Thu</span><span class=\"nnw-event-num\">14</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">1:00 PM ET</span><h4>The Power and Impact of Nurses Specialised in Wound, Ostomy and Continence Care</h4></div></header><div class=\"nnw-event-body\"><p>How specialised nursing empowers patients, mentors health-care teams, and drives evidence-informed practice.</p><p class=\"nnw-event-speaker\"><strong>Dr. Kimberly LeBlanc, PhD, RN, NSWOC, FAAN</strong> — President, CNA Board</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "9ddae0e",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "9686540",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Fri</span><span class=\"nnw-event-num\">15</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">1:00 PM ET</span><h4>The Knowledge Process Model</h4></div></header><div class=\"nnw-event-body\"><p>A knowledge-based staffing framework to bridge the gap between practical and registered nurses, built around patient needs.</p><p class=\"nnw-event-speaker\"><strong>Dianne Martin, RPN, RN, MA, FCAN</strong> — CEO, WoRPN</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "fbe9830",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "b82d7ce",
+                      "elType": "widget",
+                      "settings": {
+                        "html": "<article class=\"nnw-event-card\"><header class=\"nnw-event-head\"><div class=\"nnw-event-date-col\"><span class=\"nnw-event-day\">Tue</span><span class=\"nnw-event-num\">12</span><span class=\"nnw-event-month\">May</span></div><div class=\"nnw-event-divider\"></div><div class=\"nnw-event-title-col\"><span class=\"nnw-event-time\">12:00 PM ET</span><h4>Free CASN Webinar – Advancing Equity Through Decentralized Nursing Education</h4></div></header><div class=\"nnw-event-body\"><p>A free webinar from the Canadian Association of Schools of Nursing exploring decentralized models of nursing education and their role in advancing health equity across Canada.</p><p class=\"nnw-event-speaker\"><strong>Dr. Leigh Chapman</strong> — Canada's Chief Nursing Officer</p><div class=\"nnw-event-tags\"><span class=\"nnw-tag nnw-tag-red\">Webinar</span><span class=\"nnw-tag nnw-tag-teal\">Register</span></div></div></article>",
+                        "_css_classes": "nnw-event-widget"
+                      },
+                      "elements": [],
+                      "widgetType": "html"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "ec1e984",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-thanks"
+      },
+      "elements": [
+        {
+          "id": "3066c8d",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "94c37fa",
+              "elType": "widget",
+              "settings": {
+                "title": "Share Your Thanks",
+                "header_size": "h2",
+                "align": "center",
+                "_css_classes": "nnw-thanks-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "dd3bd1b",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Nurses give so much of themselves, every single day. Take a moment to share a memory, a thank you, or a simple message of appreciation. Let's flood this board with kindness.</p>",
+                "_css_classes": "nnw-thanks-body"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "c13e443",
+              "elType": "widget",
+              "settings": {
+                "html": "<div class=\"nnw-thanks-pills\"><span class=\"nnw-thanks-pill\">\"Thank you for always showing up\"</span><span class=\"nnw-thanks-pill\">\"You made such a difference\"</span><span class=\"nnw-thanks-pill\">\"We see you, we appreciate you\"</span></div>",
+                "_css_classes": "nnw-thanks-pills-wrap"
+              },
+              "elements": [],
+              "widgetType": "html"
+            },
+            {
+              "id": "3256ddf",
+              "elType": "widget",
+              "settings": {
+                "text": "Post to the Gratitude Board",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "_css_classes": "nnw-btn-red",
+                "align": "center"
+              },
+              "elements": [],
+              "widgetType": "button"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "fc07538",
+      "elType": "section",
+      "settings": {
+        "structure": "20",
+        "_css_classes": "nnw-toolkit"
+      },
+      "elements": [
+        {
+          "id": "62be50f",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "aae7118",
+              "elType": "widget",
+              "settings": {
+                "title": "Downloadable Resources",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-red"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "8ba1515",
+              "elType": "widget",
+              "settings": {
+                "title": "Planning activities for National Nursing Week 2026?",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "0f28c78",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Download the official CNA toolkit to help you celebrate and recognise the impact of nurses at your workplace, clinic, or in your community. Everything you need to show your appreciation and spread the word.</p>",
+                "_css_classes": "nnw-toolkit-text"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "5181f8f",
+              "elType": "widget",
+              "settings": {
+                "text": "Download the Toolkit",
+                "link": {
+                  "url": "#",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "_css_classes": "nnw-btn-red"
+              },
+              "elements": [],
+              "widgetType": "button"
+            },
+            {
+              "id": "0304bb7",
+              "elType": "widget",
+              "settings": {
+                "html": "<div class=\"nnw-hashtags\">Share with <a href=\"#\">#CNA2026</a> <a href=\"#\">#NursingWeek2026</a> <a href=\"#\">#ThePowerofNurses</a></div>",
+                "_css_classes": "nnw-hashtags-wrap"
+              },
+              "elements": [],
+              "widgetType": "html"
+            }
+          ],
+          "isInner": false
+        },
+        {
+          "id": "3a7d681",
+          "elType": "column",
+          "settings": {
+            "_column_size": 50,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "851ccb5",
+              "elType": "widget",
+              "settings": {
+                "icon_list": [
+                  {
+                    "_id": "71fd2a3",
+                    "text": "Social media graphics for Instagram, Facebook, X, and LinkedIn",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "3f3f1b6",
+                    "text": "Printable posters for your workplace or community space",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "e1a058e",
+                    "text": "Shareable digital resources for your team or clinic",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "2ee7740",
+                    "text": "Campaign assets aligned with the national theme",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "icon_color": "#0E8181",
+                "space_between": {
+                  "unit": "px",
+                  "size": 14,
+                  "sizes": []
+                },
+                "_css_classes": "nnw-checklist"
+              },
+              "elements": [],
+              "widgetType": "icon-list"
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "df2ca1d",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-learning"
+      },
+      "elements": [
+        {
+          "id": "0f9bab2",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "76ace20",
+              "elType": "widget",
+              "settings": {
+                "title": "Professional Development",
+                "header_size": "div",
+                "_css_classes": "nnw-label nnw-label-red"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "6df7ab1",
+              "elType": "widget",
+              "settings": {
+                "title": "Other Learning Opportunities",
+                "header_size": "h2",
+                "_css_classes": "nnw-h2"
+              },
+              "elements": [],
+              "widgetType": "heading"
+            },
+            {
+              "id": "e221951",
+              "elType": "widget",
+              "settings": {
+                "editor": "<p>Beyond National Nursing Week, these resources support ongoing learning, wellness, and professional growth for nurses across Canada.</p>",
+                "_css_classes": "nnw-section-intro"
+              },
+              "elements": [],
+              "widgetType": "text-editor"
+            },
+            {
+              "id": "689b322",
+              "elType": "section",
+              "settings": {
+                "structure": "30",
+                "_css_classes": "nnw-learning-grid"
+              },
+              "elements": [
+                {
+                  "id": "2b69f1c",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-learning-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "ba2c0bd",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Webinar Series",
+                        "header_size": "div",
+                        "_css_classes": "nnw-tag-small"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "ec9d1f8",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Supporting and Sustaining the Mental Health and Wellness of Our Nursing Workforce",
+                        "header_size": "h4",
+                        "_css_classes": "nnw-learning-card-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "9d1ca48",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>A three-part series by the Canadian Nurses Association, Canadian Federation of Mental Health Nurses and Canadian Federation of Nurses Unions.</p>",
+                        "_css_classes": "nnw-learning-card-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "375d2aa",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-learning-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "a5ed5e5",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Cultural Awareness",
+                        "header_size": "div",
+                        "_css_classes": "nnw-tag-small"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "2a79d8b",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "The Path: Your Journey Through Indigenous Canada",
+                        "header_size": "h4",
+                        "_css_classes": "nnw-learning-card-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "64b6878",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>A cultural awareness course through a CNA and NVision Insight Group partnership, supporting nurses in building understanding, accountability, and meaningful change.</p>",
+                        "_css_classes": "nnw-learning-card-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "dd48d57",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-learning-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "96e152d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Past Webinars",
+                        "header_size": "div",
+                        "_css_classes": "nnw-tag-small"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "a42e07c",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "2025 Nursing Week Webinar Recordings",
+                        "header_size": "h4",
+                        "_css_classes": "nnw-learning-card-title"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "a15d254",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>Sessions include \"The Power of Nurses to Transform Care with AI,\" \"Transforming Health, Our Future and Our Planet,\" and \"Nurses Transforming Health Through Patient Safety Leadership.\"</p>",
+                        "_css_classes": "nnw-learning-card-body"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    },
+    {
+      "id": "d8233e8",
+      "elType": "section",
+      "settings": {
+        "structure": "10",
+        "_css_classes": "nnw-cna-footer"
+      },
+      "elements": [
+        {
+          "id": "7370f89",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5cf81c8",
+              "elType": "section",
+              "settings": {
+                "structure": "21",
+                "_css_classes": "nnw-cna-card"
+              },
+              "elements": [
+                {
+                  "id": "08d35f8",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 66,
+                    "_inline_size": null
+                  },
+                  "elements": [
+                    {
+                      "id": "c8b6974",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Mark Your Calendar",
+                        "header_size": "div",
+                        "_css_classes": "nnw-label nnw-label-white"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "d29d312",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "CNA Conference 2026",
+                        "header_size": "h3",
+                        "_css_classes": "nnw-cna-card-h3"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "4fad323",
+                      "elType": "widget",
+                      "settings": {
+                        "editor": "<p>The first national nursing conference organised by CNA in eight years is coming to Winnipeg. Join nurses from across Canada for three days of connection, learning, and leadership.</p>",
+                        "_css_classes": "nnw-cna-desc"
+                      },
+                      "elements": [],
+                      "widgetType": "text-editor"
+                    },
+                    {
+                      "id": "528a00d",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "September 21–23, 2026",
+                        "header_size": "div",
+                        "_css_classes": "nnw-cna-detail"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    },
+                    {
+                      "id": "3bdc487",
+                      "elType": "widget",
+                      "settings": {
+                        "title": "Winnipeg, MB",
+                        "header_size": "div",
+                        "_css_classes": "nnw-cna-detail"
+                      },
+                      "elements": [],
+                      "widgetType": "heading"
+                    }
+                  ],
+                  "isInner": true
+                },
+                {
+                  "id": "e9312d6",
+                  "elType": "column",
+                  "settings": {
+                    "_column_size": 33,
+                    "_inline_size": null,
+                    "_css_classes": "nnw-cna-btn-col"
+                  },
+                  "elements": [
+                    {
+                      "id": "ab81830",
+                      "elType": "widget",
+                      "settings": {
+                        "text": "Register Now",
+                        "link": {
+                          "url": "#",
+                          "is_external": "",
+                          "nofollow": ""
+                        },
+                        "_css_classes": "nnw-btn-cna-white"
+                      },
+                      "elements": [],
+                      "widgetType": "button"
+                    }
+                  ],
+                  "isInner": true
+                }
+              ],
+              "isInner": true
+            }
+          ],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": []
+}
